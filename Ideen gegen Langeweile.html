@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ideen gegen Langeweile</title>
+<style>
+:root{--bg:#f3e9e0;--tx:#4b3a34;--card:#fffaf5cc;--mut:#8c7a72;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a2220;--tx:#f1e4dc;--card:#3a2f2ccc;--mut:#b9a69c}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 12% 8%,#d9a5a055,transparent 42%),radial-gradient(circle at 88% 35%,#b8987355,transparent 42%),radial-gradient(circle at 40% 95%,#8f878244,transparent 45%)}
+header{text-align:center;padding:7vh 20px 4vh}
+h1{font-size:clamp(2.1rem,8vw,4.2rem);margin:0;line-height:1.05;background:linear-gradient(90deg,#9a6f55,#c4838b,#8f8782,#9a6f55);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 10s linear infinite}
+@keyframes flow{to{background-position:300%}}
+header p{color:var(--mut);max-width:520px;margin:12px auto 10px}
+.btn{border:0;border-radius:99px;padding:12px 24px;font:600 1rem Georgia,serif;color:#fff;background:linear-gradient(135deg,#c4838b,#9a6f55);cursor:pointer;text-decoration:none;display:inline-block;transition:.25s;box-shadow:0 8px 22px #9a6f5555;margin:5px}
+.btn:hover{transform:translateY(-3px) scale(1.05)}.btn.x{background:#0000001a;color:var(--tx);box-shadow:none}
+i{font-style:normal}.hv:hover i{display:none}.hv:hover:after{content:attr(data-h)}
+@media (hover:none){.hv i{display:none}.hv:after{content:attr(data-h)}}
+.wh{--s:min(78vw,300px);aspect-ratio:1;width:var(--s);border-radius:50%;margin:18px auto;position:relative;border:8px solid var(--card);box-shadow:0 10px 40px #9a6f5566;transition:transform 4s cubic-bezier(.1,.8,.1,1)}
+.wh span{position:absolute;left:50%;top:50%;width:0;height:0;font-size:calc(var(--s)*var(--f,.1));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.modal .wh{--s:min(70vw,260px)}.modal .wh.big{--s:min(80vw,330px)}
+.pw{position:relative;display:inline-block}.pin{position:absolute;left:50%;top:-4px;transform:translateX(-50%);font-size:2rem;z-index:2;filter:drop-shadow(0 2px 3px #0005)}
+.dd{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px;backdrop-filter:blur(12px);background:var(--card)}
+nav button{border:0;background:#0000000d;color:var(--tx);border-radius:99px;padding:7px 15px;cursor:pointer;font:500 .9rem Georgia,serif;transition:.2s}
+nav button:hover,nav button.on{background:var(--c,#9a6f55);color:#fff;transform:scale(1.08)}
+main{max-width:1000px;margin:0 auto;padding:20px}
+section{margin:46px 0}section h2{font-size:1.7rem;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:14px}
+.card{aspect-ratio:1;border-radius:26px;background:var(--card);border:2px solid #ffffff44;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:2.4rem;font-weight:700;color:var(--c);opacity:0;transform:translateY(40px) scale(.9)}
+.card.in{opacity:1;transform:none;transition:opacity .6s,transform .6s cubic-bezier(.2,.9,.3,1.3)}
+.card.in:hover{transform:scale(1.12) rotate(-3deg);background:var(--c);color:#fff;box-shadow:0 14px 28px var(--c);z-index:2;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+#wr{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#000a;z-index:20;padding:20px;overflow:auto}
+#wr.open{display:flex}
+.modal{background:var(--bg);border-radius:30px;padding:30px 24px;max-width:420px;width:100%;text-align:center;animation:pop .4s cubic-bezier(.2,.9,.3,1.4);--c:#9a6f55;max-height:100%;overflow:auto}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.modal .n{font-size:3.6rem;font-weight:700;color:var(--c)}.modal h3{font-size:1.3rem;margin:6px 0}
+input{width:100%;padding:12px 16px;border-radius:99px;border:2px solid var(--c);background:var(--card);color:var(--tx);font:1rem Georgia,serif;margin:8px 0}
+.tl{text-align:left;padding-left:22px}.tl li{margin:6px 0}.tl li.dn{background:#cfe6c4;color:#35502f;border-radius:10px;padding:4px 10px;list-style:none;margin-left:-22px}.pk{cursor:pointer}.pk:hover{color:var(--c)}
+.sw{width:60px;height:60px;border-radius:50%;margin:8px auto}
+footer{text-align:center;color:var(--mut);padding:40px 20px}
+.fl{position:fixed;font-size:1.5rem;pointer-events:none;z-index:-1;animation:up linear infinite;opacity:.4}
+@keyframes up{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+.card{position:relative}.hr{position:absolute;top:9px;right:13px;font-size:1.15rem;line-height:1;color:var(--c);cursor:pointer;transition:.2s}.hr:hover{transform:scale(1.3)}.card:hover .hr{color:#fff}
+.card.in.done{opacity:.45}
+#fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:10px 12px;color:var(--mut);font-size:.9rem}
+.chip{border:2px solid #9a6f5566;background:none;color:var(--tx);border-radius:99px;padding:5px 13px;cursor:pointer;font:500 .85rem Georgia,serif;transition:.2s}.chip:hover,.chip.on{background:#9a6f55;color:#fff;border-color:#9a6f55}
+select,textarea{width:100%;padding:12px 16px;border-radius:18px;border:2px solid var(--c);background:var(--card);color:var(--tx);font:1rem Georgia,serif;margin:8px 0}
+
+.card{position:relative}.card.in.dn{opacity:.45}.card.in.dn:hover{opacity:1}
+.hrt{position:absolute;top:7px;right:10px;font-size:1.15rem;line-height:1;color:inherit;opacity:.55;transition:.2s;user-select:none}
+.hrt:hover,.hrt.on{opacity:1;transform:scale(1.3)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center;padding:8px 12px;font-size:.9rem;color:var(--mut)}
+.chip{border:0;background:#0000000d;color:var(--tx);border-radius:99px;padding:6px 13px;cursor:pointer;font:500 .85rem Georgia,serif;transition:.2s}
+.chip:hover,.chip.on{background:#9a6f55;color:#fff;transform:scale(1.07)}
+textarea,select{width:100%;padding:12px 16px;border-radius:18px;border:2px solid var(--c);background:var(--card);color:var(--tx);font:1rem Georgia,serif;margin:6px 0}
+.lb{text-align:left;color:var(--mut);font-size:.8rem;margin-top:8px}
+</style></head><body>
+<header><h1>Ideen gegen Langeweile</h1><p>Dreh am Glücksrad, wenn du dich nicht entscheiden kannst, oder such dir unten selbst eine Zahl aus.</p>
+<div class="pw"><div class="pin">🔻</div><div class="wh" id="w"></div></div><br><button class="btn" onclick="spin()">Drehen!</button></header>
+<div class="bar" id="ub"></div><nav id="nav"></nav><div class="bar" id="ft"></div><main id="m"></main>
+<main id="fwh" style="text-align:center"><h2 style="justify-content:center">🎡 Mein eigenes Glücksrad</h2><p style="color:var(--mut)">Schreib deine Möglichkeiten rein, zum Beispiel fünf Häkelideen, und lass das Rad entscheiden. Wenn du die Seite schließt, ist es wieder leer, außer du speicherst es.</p><input id="fi" placeholder="Möglichkeit eintippen …" maxlength="60" onkeydown="if(event.key=='Enter')fa()" style="max-width:420px"><br><button class="btn" onclick="fa()">➕ Hinzufügen</button><div id="fo"></div></main><footer>♡ made with love ♡</footer>
+<div id="wr" onclick="if(event.target===this)cl()"><div class="modal" id="md"></div></div>
+<script>
+// ✏️ Ideen: [Text, Emoji, Optionen]. Optionen: i = Inspo-Pinnwand, p = Pinterest-Suche, y = [[Hover-Name, YouTube-Suche]], l = [[Name, Link]], w = Glücksrad (col, doku, land, rez, fru, list, res)
+const B='https://de.pinterest.com/annikastrehlke/lena/';
+const CATS=[
+{n:"Kreativ",c:"#c4838b",i:[["Ein Armband knüpfen – aus Perlen oder Wolle","🧶",{i:"armand-machen"}],["Aus Modelliermasse kleine Deko formen","🏺",{i:"modelliermasse-deko"}],["Ein eigenes Lesezeichen basteln","🔖",{i:"lesezeichen"}],["Eine Leinwand bemalen","🖼️",{i:"leinwand"}],["Ein Poster mit Zitat oder Bibelvers gestalten","✍️",{i:"poster"}],["Einen Blumentopf bemalen und Samen einpflanzen","🌱",{i:"blumentopf"}],["Origami-Figuren falten lernen","🦢",{i:"origami"}],["Eine Kerze mit Wachs bemalen","🕯️",{i:"kerze-mit-wachs"}],["Mandalas oder ein Ausmalbuch ausmalen","🖍️"],["Eine Stofftasche bemalen oder besticken","👜",{i:"stofftasche"}],["Socken besticken","🧦",{i:"socken-besticken"}],["Einen Untersetzer selber machen","☕",{i:"untersetzer"}],["Aus Modelliermasse etwas Nützliches für die Küche formen","🍽️",{i:"modelliermasse-k%C3%BCche"}],["Ein Kartenspiel bemalen – ganz oder einzelne Karten","🃏",{i:"kartendeck"}],["Eine Bibelstelle lesen und Bibel-Art dazu gestalten","📖",{p:"Bibelart"}],["Wolken fotografieren, Figuren darin entdecken und nachmalen","☁️",{i:"wolken"}],["Ein Visionboard gestalten – für 1 Jahr, 6 oder 2 Monate","🌈",{p:"Visionboard inspo"}],["Bastle etwas aus Pfeifenputzern","🧸",{i:"pfeifenputzer"}],["Etwas häkeln","🧵",{i:"h%C3%A4keln"}],["Ein Gedicht schreiben","📜"]]},
+{n:"Self Care",c:"#a6786a",i:[["Wellnessabend mit Maske, Kerze und Film","🧖‍♀️"],["Eine neue Frisur ausprobieren","💇‍♀️",{i:"frisuren"}],["Einen Brief an dein Zukunfts-Ich schreiben","💌"],["Allein ins Café gehen","🍰",{l:[["☕ Café Hygge","https://cafe-hygge-mannheim.de/speisekarte/"],["☕ SNOCKS Coffee","https://www.tripadvisor.de/Restaurant_Review-g187290-d22849757-Reviews-SNOCKS_Coffee-Mannheim_Baden_Wurttemberg.html"],["☕ Café Pfau","https://www.tripadvisor.de/Restaurant_Review-g187290-d7395758-Reviews-Cafe_Pfau-Mannheim_Baden_Wurttemberg.html"],["☕ Café Fräulein Schiller","https://www.tripadvisor.de/Restaurant_Review-g187290-d9741244-Reviews-Cafe_Fraulein_Schiller-Mannheim_Baden_Wurttemberg.html"]]}],["Einen Sonnenuntergang genießen","🌅"],["Draußen ein Buch lesen","📚"],["Neue Outfits aus dem Schrank kombinieren – oder Pinterest-Looks nachstylen","👗",{i:"outfit"}],["Eine Bucket List schreiben","📝",{i:"bucket-list"}],["Eine 30-Tage-Challenge starten: Was möchte ich erreichen?","🎯"],["Eine Lieblingsbibelstelle lesen","🕊️"],["Eis essen gehen","🍦"]]},
+{n:"Aktiv & Draußen",c:"#8f8782",i:[["Spaziergang ohne Ziel","🚶‍♀️"],["Foto Colour Hunting","📸",{i:"colour-hunting",w:"col"}],["Picknick","🧺",{i:"picknick"}],["Geh an einen unbekannten Ort oder dorthin, wo du schon lange hinwolltest","🗺️"],["Fahrradtour","🚲"],["Yoga oder Pilates","🧘‍♀️",{y:[["Pilates","Pilates"],["Yoga","Yoga"]]}],["Workout","💪",{y:[[0,"Workout"]]}],["Einen Tanz lernen","💃",{y:[[0,"Tanz lernen"]]}],["Eine Choreo zu deinem Lieblingslied entwickeln","🎶",{y:[[0,"Tanzchoreo erstellen"]],p:"Tanzchoreo erstellen"}],["Flohmarkt oder Second-Hand-Läden durchstöbern","🛍️",{l:[["🛍️ Märkte in Mannheim","https://rausgegangen.de/mannheim/kategorie/markt/"],["👚 Secondplus","https://secondplus.de/shops/secondplus-second-hand-mannheim-stadt/"],["👚 M7 Second Hand","https://www.m7-second-hand.de/"],["👚 Markthaus","https://www.markthaus-mannheim.de/secondhand-mannheim/"]]}],["Fahre mit der Bahn irgendwohin, steig an einer zufälligen Haltestelle aus und erkunde die Gegend","🚆"]]},
+{n:"Lernen & Entdecken",c:"#b89873",i:[["Rätselheft lösen","🧩"],["Kartentricks lernen","🎩",{y:[[0,"Kartentricks lernen"]]}],["Etwas über ein Land lernen – Regionen, Städte, Wetter, Sprache, Kultur, Essen, Sehenswürdigkeiten","🌍",{w:"land"}],["Begriffe in Gebärdensprache lernen","🤟",{y:[[0,"Gebärdensprache lernen"]]}],["Eine Doku zu einem Thema schauen","🎬",{w:"doku",l:[["▶️ YouTube","https://www.youtube.com"],["🏰 Disney+","https://www.disneyplus.com"]]}],["Lerne 10 unnötige oder lustige Side Facts","💡"],["Hinterfrage alles, was du siehst, und wie es funktioniert – schreib es auf","🤔",{w:"list"}],["Recherchiere ein oder mehrere Themen von deiner Liste","📚",{w:"res"}],["Such dir eine interessante Person heraus und recherchiere über sie","🌟"],["Lerne 10 neue Wörter auf Spanisch","🇪🇸"]]},
+{n:"Küche & Zuhause",c:"#d1a09a",i:[["Ein Rezept aus einem anderen Land kochen","🍜",{w:"rez"}],["Das Rezept backen, das schon lange auf deiner Liste steht","🧁"],["Frühstück wie in einem anderen Land","🥐",{w:"fru"}],["Die eine Ecke neu gestalten, die dich schon lange nervt","🛋️"],["Dein Zimmer komplett aufräumen und putzen","🧹"],["Die Galerie ausmisten","📱"],["Eine Limonade selber machen","🍋",{i:"limonade"}]]}];
+const S=p=>`<svg class="dd" viewBox="0 0 32 32">${p}</svg>`;
+const D={"Kreativ":S('<path d="M16 4C9 4 4 9 4 15s4 11 10 11c3 0 3-3 1-4s-1-4 2-4h4c3 0 5-2 5-5 0-5-5-9-10-9z"/><circle cx="10" cy="14" r="1.3"/><circle cx="15" cy="9" r="1.3"/><circle cx="21" cy="11" r="1.3"/>'),"Self Care":S('<path d="M16 27C6 20 4 14 4 10.5 4 7 6.500 5 9.500 5c3 0 5 2 6.500 4.500C17.500 7 19.500 5 22.500 5 25.500 5 28 7 28 10.500 28 14 26 20 16 27z"/><path d="M16 12v6M13 15h6"/>'),"Aktiv & Draußen":S('<circle cx="16" cy="16" r="5"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M7 7l3 3M22 22l3 3M25 7l-3 3M10 22l-3 3"/>'),"Lernen & Entdecken":S('<path d="M10 21c-3-2-4-5-4-8a10 10 0 0 1 20 0c0 3-1 6-4 8v3H10z"/><path d="M12 28h8M13 24h6"/>'),"Küche & Zuhause":S('<path d="M3 16 16 5l13 11M6 14v14h20V14"/><path d="M16 24c-3-2-4-3-4-5 0-1.500 1-2.500 2.200-2.500.7 0 1.400.4 1.800 1 .4-.6 1.100-1 1.800-1 1.200 0 2.200 1 2.200 2.500 0 2-1 3-4 5z"/>')};
+CATS.forEach(c=>c.e=D[c.n]);
+const CO="🇮🇹 Italien,🇯🇵 Japan,🇲🇽 Mexiko,🇮🇳 Indien,🇫🇷 Frankreich,🇬🇷 Griechenland,🇹🇷 Türkei,🇪🇸 Spanien,🇹🇭 Thailand,🇲🇦 Marokko,🇺🇸 USA,🇧🇷 Brasilien,🇰🇷 Südkorea,🇱🇧 Libanon,🇸🇪 Schweden,🇪🇹 Äthiopien,🇨🇳 China,🇻🇳 Vietnam,🇮🇩 Indonesien,🇵🇪 Peru,🇦🇷 Argentinien,🇨🇦 Kanada,🇦🇺 Australien,🇳🇿 Neuseeland,🇪🇬 Ägypten,🇿🇦 Südafrika,🇳🇬 Nigeria,🇰🇪 Kenia,🇹🇳 Tunesien,🇮🇷 Iran,🇮🇱 Israel,🇬🇪 Georgien,🇵🇱 Polen,🇭🇺 Ungarn,🇵🇹 Portugal,🇳🇴 Norwegen,🇫🇮 Finnland,🇩🇰 Dänemark,🇮🇸 Island,🇮🇪 Irland,🇬🇧 Großbritannien,🇦🇹 Österreich,🇨🇭 Schweiz,🇳🇱 Niederlande,🇨🇺 Kuba,🇨🇴 Kolumbien,🇨🇱 Chile,🇯🇲 Jamaika,🇵🇭 Philippinen,🇲🇾 Malaysia,🇱🇰 Sri Lanka,🇳🇵 Nepal,🇯🇴 Jordanien,🇭🇷 Kroatien,🇬🇭 Ghana".split(',').map(s=>{const i=s.indexOf(' ');return[s.slice(0,i),s.slice(i+1)]});
+const COL=[["Blau","#6f9fd0"],["Grün","#7fb069"],["Gelb","#e8c547"],["Rosa","#e8a0b4"],["Rot","#c85a54"],["Orange","#e8944a"]];
+const TH=[["🏛️","Geschichtliche Ereignisse"],["🐾","Tiere"],["🌍","Länder"],["⚙️","Funktion eines Gegenstands"],["🚀","Weltall"],["👤","Berühmte Persönlichkeiten"],["🌦️","Natur und Wetter"],["🫀","Der menschliche Körper"],["🍲","Essen und Kulinarik"],["💡","Erfindungen"],["🐠","Meeresleben"],["🎼","Kunst und Musik"]];
+const PAL=["#c4838b","#a6786a","#8f8782","#b89873","#d1a09a","#7b5e50","#b8a99d"];
+let TOP=[];
+const sv=()=>save();
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ALL=[];let k=0,cur=0;CATS.forEach(c=>c.i.forEach(x=>ALL.push({n:++k,t:x[0],e:x[1],o:x[2]||{},c:c.c,cat:c.n,ce:c.e})));
+const P=q=>'https://www.pinterest.com/search/pins/?q='+encodeURIComponent(q),G=q=>'https://www.google.com/search?q='+encodeURIComponent(q),Y=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
+const L=(u,t)=>`<a class="btn" target="_blank" rel="noopener" href="${u}">${t}</a>`;
+const m=document.getElementById('m'),nav=document.getElementById('nav'),wr=document.getElementById('wr'),md=document.getElementById('md');
+nav.innerHTML='<button class="on" data-f="">Alle</button>'+CATS.map(c=>`<button data-f="${c.n}" style="--c:${c.c}">${c.e} ${c.n}</button>`).join('');
+CATS.forEach(c=>{const s=document.createElement('section');s.dataset.cat=c.n;s.innerHTML=`<h2>${c.e} ${c.n}</h2><div class="grid">`+ALL.filter(a=>a.cat===c.n).map(a=>`<div class="card" style="--c:${a.c}" onclick="op(${a.n})">${a.n}</div>`).join('')+'</div>';m.appendChild(s)});
+nav.onclick=e=>{const f=e.target.dataset.f;if(f===undefined)return;[...nav.children].forEach(b=>b.classList.toggle('on',b===e.target));document.querySelectorAll('section').forEach(s=>s.style.display=!f||s.dataset.cat===f?'':'none');scrollTo({top:nav.offsetTop-5,behavior:'smooth'})};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const d=[...e.target.parentNode.children].indexOf(e.target)%6*70;setTimeout(()=>e.target.classList.add('in'),d);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.card').forEach(c=>io.observe(c));
+function mk(el,it,cols,f,r){const n=it.length;el.style.background='conic-gradient('+it.map((_,i)=>`${cols[i%cols.length]} ${i*100/n}% ${(i+1)*100/n}%`).join(',')+')';el.style.setProperty('--f',f);el.innerHTML=it.map((t,i)=>`<span style="transform:rotate(${(i+.5)*360/n}deg) translateY(calc(var(--s)*-${r}))">${t}</span>`).join('');el._r=0;el._b=0}
+function turn(el,n,cb){if(el._b)return;el._b=1;el._r+=1440+Math.random()*360;el.style.transform=`rotate(${el._r}deg)`;setTimeout(()=>{el._b=0;cb(Math.floor(((360-el._r%360)%360)/360*n))},4100)}
+function cfg(w){
+if(w=='col')return{it:COL.map(_=>''),cl:COL.map(x=>x[1]),f:.1,r:.34,res:i=>`<h3>${COL[i][0]}!</h3><div class="sw" style="background:${COL[i][1]}"></div>`};
+if(w=='doku')return{it:TH.map(x=>x[0]),cl:PAL,f:.1,r:.34,res:i=>`<h3>${TH[i][0]} ${TH[i][1]}</h3>`};
+return{it:CO.map(x=>x[0]),cl:PAL,f:.042,r:.44,big:1,res:i=>{const c=CO[i][1];let h=`<h3>${CO[i][0]} ${c}!</h3>`;if(w=='land')return h+L(G(c),'🔎 Google');const q=(w=='rez'?'Rezept kochen ':'Rezept Frühstück ')+c;return h+L(P(q),'📌 Pinterest')+L(G(q),'🔎 Google')}}}
+function btns(o){let h='';if(o.i)h+=L(B+o.i+'/','📌 Inspo');(o.y||[]).forEach(y=>h+=`<a class="btn" target="_blank" rel="noopener" href="${Y(y[1])}">▶️ ${y[0]||'YouTube'}</a>`);if(o.p)h+=L(P(o.p),'📌 Pinterest');(o.l||[]).forEach(x=>h+=L(x[1],x[0]));return h}
+const WB=(big,lbl)=>`<div class="pw"><div class="pin">🔻</div><div class="wh${big?' big':''}" id="cw"></div></div><br><button class="btn" onclick="sp()">${lbl||'Drehen!'}</button><div id="cr"></div>`;
+function op(n){cur=n;const a=ALL[n-1],o=a.o,w=o.w;md.style.setProperty('--c',a.c);let b='',C;
+if(w=='list')b=`<input id="ti" placeholder="Neues Thema …" onkeydown="if(event.key=='Enter')ad()"><button class="btn" onclick="ad()">➕ Hinzufügen</button><ul class="tl">${TOP.map(x=>`<li class="${x.d?'dn':''}">${x.d?'✅ ':''}${esc(x.t)}</li>`).join('')||'<li style="list-style:none">Noch nichts auf der Liste</li>'}</ul>`;
+else if(w=='res'){const oi=ro();b=oi.length?`<ol class="tl">${oi.map(i=>`<li class="pk" onclick="pick(${i})">${esc(TOP[i].t)}</li>`).join('')}</ol>`+WB(0):'<p>Deine Liste ist leer oder schon alles abgehakt. Trag neue Themen bei „Hinterfrage alles“ ein.</p>'}
+else if(w){C=cfg(w);b=WB(C.big)}
+b+=btns(o);
+md.innerHTML=`<div class="n">${a.n}</div><div style="font-size:2.8rem">${a.e}</div><h3>${a.t}</h3><p style="color:var(--mut)">${a.ce} ${a.cat}</p>${b}<br><button class="btn x" onclick="cl()">Schließen</button>`;
+if(w=='res'){const oi=ro();if(oi.length)mk(document.getElementById('cw'),oi.map((_,i)=>i+1),PAL,.1,.34)}else if(C)mk(document.getElementById('cw'),C.it,C.cl,C.f,C.r);
+wr.classList.add('open')}
+const ro=()=>TOP.map((x,i)=>i).filter(i=>!TOP[i].d);
+function sp(){const o=ALL[cur-1].o,w=o.w,el=document.getElementById('cw'),r=document.getElementById('cr');
+if(w=='res'){const oi=ro();turn(el,oi.length,k=>pick(oi[k]))}else{const C=cfg(w);turn(el,C.it.length,i=>r.innerHTML=C.res(i))}}
+function pick(i){document.getElementById('cr').innerHTML=`<h3>${esc(TOP[i].t)}</h3><button class="btn" onclick="ab(${i})">✅ Thema abhaken</button>`}
+function ab(i){TOP[i].d=1;sv();op(cur)}
+function ad(){const v=document.getElementById('ti').value.trim();if(!v)return;TOP.push({t:v,d:0});sv();op(cur)}
+function cl(){if(U)wr.classList.remove('open')}
+const w=document.getElementById('w');mk(w,CATS.map(c=>c.e),CATS.map(c=>c.c),.1,.34);
+function spin(){turn(w,CATS.length,i=>{const l=ALL.filter(x=>x.cat===CATS[i].n);op(l[Math.floor(Math.random()*l.length)].n)})}
+for(let i=0;i<12;i++){const f=document.createElement('div');f.className='fl';f.textContent=['🤎','🌸','🍂','🤍','🎀'][i%5];f.style.left=Math.random()*100+'vw';f.style.animationDuration=16+Math.random()*20+'s';f.style.animationDelay=-Math.random()*30+'s';document.body.appendChild(f)}
+
+// ===== Profile, Favoriten, Erledigt, Filter, eigene Ideen =====
+const BI=ALL.slice(),$=id=>document.getElementById(id);let U=null,ST=null,CS=[],curF='',fm='',fw='',first=1,WK='';
+const DF=()=>({fav:[],done:[],topics:[],cats:[],ideas:[],wheels:{}}),K=n=>'ideen:'+n.trim().toLowerCase();
+const ld=n=>{try{return JSON.parse(localStorage.getItem(K(n)))}catch(e){return null}};
+function save(){if(!U)return;try{localStorage.setItem(K(U),JSON.stringify(ST))}catch(e){}}
+const DS=S('<path d="M16 4l3.6 8 8.4 1-6.2 5.8 1.7 8.4L16 23l-7.5 4.2 1.7-8.4L4 13l8.4-1z"/>');
+const MO=[["Ruhig","😌 Ruhig"],["Energie","⚡ Energie"],["Kreativ","🎨 Kreativ"],["Neugierig","🧠 Neugierig"]],WE=[["Sonne","☀️ Schönes Wetter"],["Regen","🌧️ Regenwetter"]];
+const ENG=/Fahrrad|Tanz|Choreo|Workout|Yoga|Spaziergang|Colour|Eis|Bahn|unbekannten Ort|Flohmarkt|Picknick|putzen|Ecke/,OUT=/Spaziergang|Colour|Picknick|unbekannten Ort|Fahrrad|Sonnenuntergang|[Dd]raußen|Eis|Bahn|Wolken|Flohmarkt|Café/,BOTH=/Café|Flohmarkt|Bahn|Eis/;
+const id=a=>a.u||a.t,isF=a=>ST.fav.includes(id(a));
+const mo=a=>a.cu?(a.m?[a.m]:MO.map(x=>x[0])):[ENG.test(a.t)?'Energie':'Ruhig'].concat(a.cat=='Kreativ'?['Kreativ']:[],a.cat=='Lernen & Entdecken'?['Neugierig']:[]);
+const wf=a=>a.cu?(a.wx=='Beides'?['Sonne','Regen']:[a.wx]):BOTH.test(a.t)?['Sonne','Regen']:OUT.test(a.t)?['Sonne']:['Regen'];
+function build(){ALL.length=0;let k=0;CS.forEach(c=>BI.filter(a=>a.cat==c.n).concat(ST.ideas.filter(x=>x.cat==c.n).map(x=>({t:x.t,e:'✨',o:{l:x.l||[]},c:c.c,cat:c.n,ce:c.e,u:x.id,m:x.m,wx:x.wx,cu:1}))).forEach(a=>ALL.push(Object.assign({},a,{n:++k}))))}
+function mt(el,it,cols){const n=it.length,f=n<=6?.055:n<=12?.045:.036;el.style.background='conic-gradient('+it.map((_,i)=>`${cols[i%cols.length]} ${i*100/n}% ${(i+1)*100/n}%`).join(',')+')';el.style.setProperty('--f',f);el.innerHTML=it.map((t,i)=>`<span style="width:calc(var(--s)*.38);transform-origin:0 0;${(i+.5)*360/n>180?`justify-content:flex-end;transform:rotate(${(i+.5)*360/n+90}deg) translateX(calc(var(--s)*-.48))`:`justify-content:flex-start;transform:rotate(${(i+.5)*360/n-90}deg) translateX(calc(var(--s)*.1))`}"><b style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%">${t}</b></span>`).join('');el._r=0;el._b=0}
+function render(){
+CS=CATS.concat(ST.cats.map((c,i)=>({n:c.n,c:PAL[(i+2)%PAL.length],e:DS})));build();
+const vis=a=>(!fm||mo(a).includes(fm))&&(!fw||wf(a).includes(fw));
+$('ub').innerHTML='<button class="chip" onclick="bk()">💾 Sicherung</button>';
+const chip=(x,k)=>`<button class="chip${(k=='fm'?fm:fw)==x[0]?' on':''}" onclick="sf('${k}','${x[0]}')">${x[1]}</button>`;
+$('ft').innerHTML='<span>Stimmung:</span>'+MO.map(x=>chip(x,'fm')).join('')+'<span>Wetter:</span>'+WE.map(x=>chip(x,'fw')).join('')+'<button class="chip" onclick="ne()">➕ Eigene Idee</button>';
+nav.innerHTML=`<button data-f="" class="${curF?'':'on'}">Alle</button><button data-f="♥" class="${curF=='♥'?'on':''}" style="--c:#c4838b">❤️ Favoriten</button>`+CS.map(c=>`<button data-f="${c.n}" class="${curF==c.n?'on':''}" style="--c:${c.c}">${c.e} ${c.n}</button>`).join('');
+const card=a=>`<div class="card${first?'':' in'}${ST.done.includes(id(a))?' dn':''}" style="--c:${a.c}" onclick="op(${a.n})"><span class="hrt" onclick="event.stopPropagation();tf(${a.n})">${isF(a)?'♥':'♡'}</span>${a.n}</div>`;
+const grid=(l,t)=>l.length?`<div class="grid">${l.map(card).join('')}</div>`:`<p style="color:var(--mut)">${t}</p>`;
+let h='';
+if(curF==''||curF=='♥')h+=`<section><h2>❤️ Favoriten</h2>${grid(ALL.filter(a=>isF(a)&&vis(a)),'Tippe oben rechts bei einer Zahl auf ♡, dann erscheint sie hier.')}</section>`;
+if(curF!='♥')CS.forEach(c=>{if(curF&&curF!=c.n)return;h+=`<section><h2>${c.e} ${c.n}</h2>${grid(ALL.filter(a=>a.cat==c.n&&vis(a)),'Hier passt gerade nichts zu deinem Filter.')}</section>`});
+m.innerHTML=h;const wk=CS.map(c=>c.n).join('|');if(wk!=WK){WK=wk;w.style.transition='none';w.style.transform='';mk(w,CS.map(c=>c.e),CS.map(c=>c.c),.1,.34);void w.offsetWidth;w.style.transition=''}if(first){m.querySelectorAll('.card').forEach(c=>io.observe(c));first=0}}
+nav.onclick=e=>{const b=e.target.closest('button');if(!b)return;curF=b.dataset.f;render();scrollTo({top:nav.offsetTop-5,behavior:'smooth'})};
+function sf(k,v){if(k=='fm')fm=fm==v?'':v;else fw=fw==v?'':v;render()}
+function tf(n){const i=id(ALL[n-1]),x=ST.fav.indexOf(i);x<0?ST.fav.push(i):ST.fav.splice(x,1);save();render()}
+function td(n){const i=id(ALL[n-1]),x=ST.done.indexOf(i);x<0?ST.done.push(i):ST.done.splice(x,1);save();render();op(n)}
+function del(n){if(!confirm('Idee wirklich löschen?'))return;const u=ALL[n-1].u;ST.ideas=ST.ideas.filter(x=>x.id!=u);ST.fav=ST.fav.filter(x=>x!=u);ST.done=ST.done.filter(x=>x!=u);delete ST.wheels[u];save();cl();render()}
+const _op=op;op=function(n){_op(n);const a=ALL[n-1],wo=ST.wheels[id(a)];let W='';
+if(wo)W=`<ol class="tl">${wo.map((t,i)=>`<li>${t} <span class="pk" onclick="wd(${n},${i})">✕</span></li>`).join('')}</ol><input id="wi" placeholder="Weitere Möglichkeit …" maxlength="60" onkeydown="if(event.key=='Enter')wa(${n})"><button class="btn x" onclick="wa(${n})">➕ Hinzufügen</button>`+(wo.length>1?`<br><div class="pw"><div class="pin">🔻</div><div class="wh big" id="cw"></div></div><br><button class="btn" onclick="ws(${n})">Drehen!</button><div id="cr"></div>`:'');
+md.querySelector('.btn.x').insertAdjacentHTML('beforebegin',W+`<br><button class="btn" onclick="td(${n})">${ST.done.includes(id(a))?'↩️ Doch nicht erledigt':'✅ Erledigt'}</button><button class="btn" onclick="tf(${n});op(${n})">${isF(a)?'♥ Favorit':'♡ Favorit'}</button>${a.cu?`<button class="btn x" onclick="del(${n})">🗑️ Löschen</button>`:''}`);
+if(wo&&wo.length>1)mt($('cw'),wo,PAL)};
+const wq=n=>ST.wheels[id(ALL[n-1])];
+function wa(n){const v=$('wi').value.trim();if(!v)return;const x=wq(n);if(x.length<30){x.push(esc(v));save();op(n)}}
+function wd(n,i){const x=wq(n);x.splice(i,1);if(!x.length)delete ST.wheels[id(ALL[n-1])];save();op(n)}
+function ws(n){const x=wq(n);turn($('cw'),x.length,i=>$('cr').innerHTML='<h3>'+x[i]+'</h3>')}
+spin=function(){turn(w,CS.length,i=>{const l=ALL.filter(x=>x.cat==CS[i].n);if(l.length)op(l[Math.floor(Math.random()*l.length)].n)})};
+function ne(){md.style.setProperty('--c','#9a6f55');const o=l=>l.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');
+md.innerHTML=`<h3>➕ Eigene Idee</h3><input id="nt" placeholder="Deine Idee …" maxlength="150"><div class="lb">Kategorie</div><select id="nc" onchange="$('nn').style.display=this.value=='+'?'block':'none'">${CS.map(c=>`<option>${c.n}</option>`).join('')}<option value="+">➕ Neue Kategorie …</option></select><input id="nn" placeholder="Name der neuen Kategorie" maxlength="25" style="display:none"><div class="lb">Stimmung</div><select id="nm">${o(MO)}</select><div class="lb">Wetter</div><select id="nw">${o(WE)}<option value="Beides">🌤️ Egal</option></select><div class="lb">Links (optional), pro Zeile: Name | https://…</div><textarea id="nl" rows="3"></textarea><div id="er" style="color:#c85a54"></div><button class="btn" onclick="sn()">Speichern</button><button class="btn x" onclick="cl()">Abbrechen</button>`;wr.classList.add('open')}
+function sn(){const er=$('er'),t=$('nt').value.trim();let c=$('nc').value;if(!t)return er.textContent='Bitte gib eine Idee ein.';
+if(c=='+'){c=$('nn').value.replace(/[<>"&']/g,'').trim();if(!c)return er.textContent='Bitte gib einen Namen für die Kategorie ein.';if(CS.some(x=>x.n.toLowerCase()==c.toLowerCase()))return er.textContent='Diese Kategorie gibt es schon.';ST.cats.push({n:c})}
+const l=[];$('nl').value.split('\n').forEach(s=>{s=s.trim();if(!s)return;const p=s.split('|'),u=p.pop().trim().replace(/["'<>\s]/g,'');if(/^https?:\/\//i.test(u))l.push(['🔗 '+esc(p.join('|').trim()||'Link'),u])});
+ST.ideas.push({id:'u'+Date.now(),t:esc(t),cat:c,m:$('nm').value,wx:$('nw').value,l});save();cl();render()}
+function bk(){md.style.setProperty('--c','#9a6f55');md.innerHTML=`<h3>💾 Sicherung</h3><p style="color:var(--mut);font-size:.9rem">Deine Daten liegen nur in diesem Browser. Kopiere den Code und füge ihn auf einem anderen Gerät ein, oder speichere ihn als Backup.</p><textarea id="bx" rows="4" readonly onclick="this.select()">${btoa(unescape(encodeURIComponent(JSON.stringify({u:U,s:ST}))))}</textarea><button class="btn" onclick="cp()">📋 Kopieren</button><h3>Code einfügen</h3><textarea id="bi" rows="3" placeholder="Code hier einfügen"></textarea><div id="er" style="color:#c85a54"></div><button class="btn" onclick="im()">📥 Laden</button><br><button class="btn x" onclick="cl()">Schließen</button>`;wr.classList.add('open')}
+function cp(){const t=$('bx');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand('copy')}}
+function im(){try{const d=JSON.parse(decodeURIComponent(escape(atob($('bi').value.trim()))));if(!d.s)throw 0;if(!confirm('Deine aktuellen Daten werden durch die gesicherten ersetzt. Fortfahren?'))return;ST=Object.assign(DF(),d.s);TOP=ST.topics;save();cl();render();fr()}catch(e){$('er').textContent='Der Code ist ungültig.'}}
+let FW=[];
+function fr(){const n=FW.length;$('fo').innerHTML=(n?`<ol class="tl" style="display:inline-block;text-align:left">${FW.map((x,i)=>`<li>${x} <span class="pk" onclick="fx(${i})">✕</span></li>`).join('')}</ol>`:'')+(n>1?`<br><div class="pw"><div class="pin">🔻</div><div class="wh" id="fwl" style="--s:min(90vw,380px)"></div></div><br><button class="btn" onclick="fs()">Drehen!</button><button class="btn x" onclick="fv()">💾 Speichern</button><button class="btn x" onclick="FW=[];fr()">Leeren</button><div id="fres"></div>`:n?'<p style="color:var(--mut)">Trag mindestens zwei Möglichkeiten ein.</p>':'');if(n>1)mt($('fwl'),FW,PAL)}
+function fa(){const v=$('fi').value.trim();if(v&&FW.length<30){FW.push(esc(v));$('fi').value='';fr()}$('fi').focus()}
+function fx(i){FW.splice(i,1);fr()}
+function fs(){turn($('fwl'),FW.length,i=>$('fres').innerHTML='<h3>'+FW[i]+'</h3>')}
+function fv(){md.style.setProperty('--c','#9a6f55');md.innerHTML=`<h3>💾 Rad speichern</h3><p style="color:var(--mut);font-size:.9rem">Wähle die Idee, zu der dein Rad gehört, oder lege eine neue an.</p><select id="ni" onchange="$('nb').style.display=this.value=='+'?'block':'none'"><option value="">Idee auswählen …</option><option value="+">➕ Neue Idee …</option>${CS.map(c=>`<optgroup label="${c.n}">${ALL.filter(a=>a.cat==c.n).map(a=>`<option value="${a.n}">${a.n} · ${a.t.replace(/<[^>]*>/g,'').slice(0,45)}</option>`).join('')}</optgroup>`).join('')}</select><div id="nb" style="display:none"><input id="nt" placeholder="Name der neuen Idee" maxlength="80"><div class="lb">Kategorie</div><select id="nc" onchange="$('nn').style.display=this.value=='+'?'block':'none'">${CS.map(c=>`<option>${c.n}</option>`).join('')}<option value="+">➕ Neue Kategorie …</option></select><input id="nn" placeholder="Name der neuen Kategorie" maxlength="25" style="display:none"></div><div id="er" style="color:#c85a54"></div><button class="btn" onclick="sw()">Speichern</button><button class="btn x" onclick="cl()">Abbrechen</button>`;wr.classList.add('open')}
+function sw(){const er=$('er'),v=$('ni').value;if(!v)return er.textContent='Bitte wähle eine Idee oder lege eine neue an.';
+if(v!='+'){const i=id(ALL[v-1]);if(ST.wheels[i]&&!confirm('Diese Idee hat schon ein Rad. Ersetzen?'))return;ST.wheels[i]=FW.slice();save();cl();render();return}
+const t=$('nt').value.trim();let c=$('nc').value;if(!t)return er.textContent='Bitte gib der neuen Idee einen Namen.';
+if(c=='+'){c=$('nn').value.replace(/[<>"&']/g,'').trim();if(!c)return er.textContent='Bitte gib einen Namen für die Kategorie ein.';if(CS.some(x=>x.n.toLowerCase()==c.toLowerCase()))return er.textContent='Diese Kategorie gibt es schon.';ST.cats.push({n:c})}
+const nid='u'+Date.now();ST.ideas.push({id:nid,t:esc(t),cat:c,m:'',wx:'Beides',l:[]});ST.wheels[nid]=FW.slice();save();cl();render()}
+let LL=null;try{LL=localStorage.getItem('ideen:last')}catch(e){}U=LL&&ld(LL)?LL:'ich';ST=Object.assign(DF(),ld(U)||{});ST.ideas.forEach(x=>{if(x.wo){ST.wheels[x.id]=x.wo;delete x.wo}});TOP=ST.topics;render();fr();
+</script></body></html>
